@@ -1,0 +1,64 @@
+SAÉ 3.02 — Contrôle ciblé des sources versionnées
+28 novembre 2026 · Python 3.13.14 · PyQt6 en mode hors écran
+Version 4f88df5d57300043eb7614646c76df1ecb9b9e1c
+https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/tree/4f88df5d57300043eb7614646c76df1ecb9b9e1c
+
+Périmètre
+Les essais ont été relancés sur une copie du commit indiqué ci-dessus.
+7 réussites : 2 sur le dessin de la carte, 4 sur l’arbitrage des secours,
+1 sur le décodage des messages. Le test client/serveur s’arrête au lancement
+de l’écoute TCP locale, que l’environnement d’exécution refuse. Les 2 tests
+MariaDB sont ignorés car aucune base de test dédiée n’est configurée.
+Le contrôle porte sur ces 10 essais. Il ne constitue pas une recette sur deux VM.
+
+Commandes depuis la racine du projet
+python -m unittest -v tests.test_carte
+python -m unittest -v tests.test_arbitrage_secours tests.test_reseau tests.test_mariadb
+
+Sorties des tests (chemins rendus relatifs, avertissement de police Qt omis)
+
+test_bords_chaussee (tests.test_carte.TestsCarte.test_bords_chaussee)
+Vérifie que les terrains dessinés s'arrêtent au bord de la chaussée. ... qt.qpa.fonts: Populating font family aliases took 42 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+ok
+test_sorties_carte (tests.test_carte.TestsCarte.test_sorties_carte)
+Vérifie les sept sorties routières et l'absence de sortie supplémentaire au sud. ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.221s
+
+OK
+
+test_fin_priorite (tests.test_arbitrage_secours.TestsArbitrageSecours.test_fin_priorite)
+Les feux libèrent la priorité après le passage du dernier secours. ... ok
+test_mission_ancienne (tests.test_arbitrage_secours.TestsArbitrageSecours.test_mission_ancienne)
+Le camion est parti avant l'ambulance mais demande le passage après elle. ... ok
+test_missions_simultanees (tests.test_arbitrage_secours.TestsArbitrageSecours.test_missions_simultanees)
+À début de mission égal, la première demande passe en premier. ... ok
+test_secours_engage (tests.test_arbitrage_secours.TestsArbitrageSecours.test_secours_engage)
+L'ambulance déjà engagée termine avant de céder le passage au camion. ... ok
+test_decodage_messages (tests.test_reseau.TestsReseau.test_decodage_messages)
+Le décodeur attend la fin du premier message et retrouve le suivant. ... ok
+test_envoi_etat (tests.test_reseau.TestsReseau.test_envoi_etat)
+Le client retire le message de sa file après confirmation par le centre. ... ERROR
+test_doublon (tests.test_mariadb.TestsMariaDB.test_doublon)
+Le renvoi du même message n'ajoute pas une ligne à l'historique. ... skipped 'Base de test non configurée'
+test_persistance_etats (tests.test_mariadb.TestsMariaDB.test_persistance_etats)
+Deux états successifs donnent un état courant et deux lignes d'historique. ... skipped 'Base de test non configurée'
+
+======================================================================
+ERROR: test_envoi_etat (tests.test_reseau.TestsReseau.test_envoi_etat)
+Le client retire le message de sa file après confirmation par le centre.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_reseau.py", line 40, in test_envoi_etat
+    serveur.demarrer()
+    ~~~~~~~~~~~~~~~~^^
+  File "src/reseau/serveur.py", line 47, in demarrer
+    self.ecouteur.bind((self.hote, self.port))
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+FAILED (errors=1, skipped=2)
