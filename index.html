@@ -26,17 +26,17 @@
 
 <section id="accueil" class="hero">
     <div class="container hero-content">
-        <p class="tag">BUT Réseaux & Télécommunications — 1ère année</p>
+        <p class="tag">BUT Réseaux &amp; Télécommunications — 1re et 2e années</p>
         <h2>Portfolio d’apprentissage et de compétences</h2>
         <p>
-            Ce portfolio présente les projets, TP et SAÉ que j’ai réalisés pendant ma première année
-            de BUT Réseaux & Télécommunications. Il montre ma progression dans les trois compétences
-            principales : administrer les réseaux, connecter les entreprises et les usagers, et créer
-            des outils informatiques.
+            Je suis Aymeri Barbier, étudiant à l’IUT de Colmar en parcours cybersécurité.
+            Je présente ici mes projets de réseau, de télécommunications et de programmation,
+            de ma première année au carrefour communicant réalisé au semestre 3.
         </p>
         <div class="hero-buttons">
             <a href="#competences" class="btn primary">Voir les compétences</a>
             <a href="#preuves" class="btn secondary">Voir les preuves</a>
+            <a href="#projet-sae302" class="btn secondary">Accéder à la SAÉ 3.02</a>
         </div>
     </div>
 </section>
@@ -146,6 +146,32 @@
                     Cette démarche est importante pour un futur technicien réseau.
                 </p>
             </div>
+
+            <div id="sae302-administrer" class="fiche-sae" aria-labelledby="titre-sae302-administrer">
+                <h4 id="titre-sae302-administrer">SAÉ 3.02 · Intégrer le travail du binôme</h4>
+                <div class="grid two">
+                    <div class="card">
+                        <h5>1. Contexte et situation professionnelle</h5>
+                        <p>Dans « Facture sucrée », la carte et les tests de circulation utilisaient les mêmes fonctions de trajet. En novembre, je travaillais sur les virages pendant que Selim reprenait les tests. Nos modifications devaient fonctionner une fois réunies sur la branche principale.</p>
+                    </div>
+                    <div class="card">
+                        <h5>2. Apprentissages critiques ciblés</h5>
+                        <p><strong>AC21.06</strong> — « Travailler en équipe pour développer ses compétences professionnelles ».</p><p>J’ai intégré la révision des tests de Selim après mon changement sur les trajectoires. L’historique permet de suivre les deux contributions et leur réunion.</p><p><a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=118">Programme national du BUT R&amp;T, SAÉ 3.02, p. 118</a></p>
+                    </div>
+                    <div class="card">
+                        <h5>3. Description réflexive de mon activité</h5>
+                        <p>En renommant la fonction de virage arrondi, j’ai dû retrouver à la fois sa définition dans <code>trajet.py</code> et son utilisation dans <code>plan.py</code>. Si je modifiais un seul fichier, le plan appelait encore l’ancien nom.</p><p>J’ai ensuite fusionné la révision des tests. J’ai appris à lire les deux côtés d’une fusion pour expliquer ce que j’avais changé et ce que mon binôme avait testé.</p>
+                    </div>
+                    <div class="card">
+                        <h5>4. Traces et preuves vérifiables</h5>
+                        <ul>
+                            <li><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/commit/a0e0f9890d35c22dac3e69f60185bc49ed70a8fc">Mon changement dans le plan et les trajets</a> · 14 novembre.</li>
+                            <li><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/commit/a0019a843e40ca47d1559ac3248088d7bacf2014">Ma fusion avec les modifications de Selim</a> · ses changements sur sept fichiers de tests apparaissent dans la comparaison.</li>
+                            <li><a href="annexes/sae302/Bilan_Projet.pdf#page=3">Bilan du groupe, p. 3</a> · répartition du travail et intégration avec Git.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </article>
 
         <article class="competence">
@@ -224,6 +250,32 @@
                     utilisés dans une communication réelle. Cette compétence m’a permis de faire le lien entre les
                     cours de transmission et les usages professionnels comme la ToIP.
                 </p>
+            </div>
+
+            <div id="sae302-connecter" class="fiche-sae" aria-labelledby="titre-sae302-connecter">
+                <h4 id="titre-sae302-connecter">SAÉ 3.02 · Traduire une exigence en règle de priorité</h4>
+                <div class="grid two">
+                    <div class="card">
+                        <h5>1. Contexte et situation professionnelle</h5>
+                        <p>Dans la fenêtre de simulation, on peut envoyer le camion de pompiers et l’ambulance vers deux interventions. Quand les deux demandent le même carrefour, il faut déterminer qui passe et à quel moment le second peut repartir.</p>
+                    </div>
+                    <div class="card">
+                        <h5>2. Apprentissages critiques ciblés</h5>
+                        <p><strong>AC22.05</strong> — « Capacité à questionner un cahier des charges RT ».</p><p>J’ai confronté l’exigence F19 à deux cas concrets. Que faire si le premier à demander le feu est parti en mission après l’autre ? Et si un secours est déjà engagé dans le carrefour ?</p><p><a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=118">Programme national du BUT R&amp;T, SAÉ 3.02, p. 118</a></p>
+                    </div>
+                    <div class="card">
+                        <h5>3. Description réflexive de mon activité</h5>
+                        <p>J’ai distingué le début de mission de l’instant où le véhicule demande le passage. Si les deux sont au seuil et attendent, la mission la plus ancienne passe en premier. Si l’un est déjà engagé, il termine sa traversée.</p><p>J’ai modifié le choix du véhicule prioritaire et ajouté des essais avec les deux axes. J’ai appris à écrire le résultat attendu avant de toucher aux feux. Dans un essai, le camion part à 2 s et demande à 9 s. L’ambulance part à 4 s et demande à 7 s. Le camion doit passer en premier.</p>
+                    </div>
+                    <div class="card">
+                        <h5>4. Traces et preuves vérifiables</h5>
+                        <ul>
+                            <li><a href="annexes/sae302/Cahier_des_charges_SAE302.pdf#page=3">Cahier des charges, F19, p. 3</a> · règle de départage et condition de sortie.</li>
+                            <li><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/commit/271e9c93e78b886f0182a86f6ab7832fca90bcbb">Ma correction de l’arbitrage et les tests associés</a> · 21 octobre.</li>
+                            <li><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/blob/4f88df5d57300043eb7614646c76df1ecb9b9e1c/tests/test_arbitrage_secours.py#L11-L30">Lire les deux scénarios en Python</a> · <a href="annexes/sae302/Recette_SAE302.txt">consulter les résultats de recette</a>.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </article>
 
@@ -306,6 +358,32 @@
                     les formulaires. J’ai aussi appris à travailler en équipe en me concentrant sur la partie frontend
                     et sur l’interface utilisateur.
                 </p>
+            </div>
+
+            <div id="sae302-programmer" class="fiche-sae" aria-labelledby="titre-sae302-programmer">
+                <h4 id="titre-sae302-programmer">SAÉ 3.02 · Suivre une intervention de la carte au centre</h4>
+                <div class="grid two">
+                    <div class="card">
+                        <h5>1. Contexte et situation professionnelle</h5>
+                        <p>Depuis la carte PyQt6, on choisit un secours et une destination. Le début de mission produit un changement d’état. Le client l’envoie en JSON sur TCP au centre, qui conserve le dernier état de chaque secours et son historique dans MariaDB.</p>
+                    </div>
+                    <div class="card">
+                        <h5>2. Apprentissages critiques ciblés</h5>
+                        <p><strong>AC23.03</strong> — « Utiliser un protocole réseau pour programmer une application client/serveur ». J’ai repris la méthode de publication du client et ses appels depuis la fenêtre de simulation.</p><p><strong>AC23.05</strong> — « Accéder à un ensemble de données depuis une application et/ou un site web ». J’ai repris la méthode de lecture du stockage et adapté la fenêtre du centre qui présente les résultats.</p><p><a href="https://iutlaroche.univ-nantes.fr/medias/fichier/referentiel-de-formation-but-rt_1727259652009-pdf?ID_FICHE=2063976&amp;INLINE=FALSE">Référentiel de formation du BUT R&amp;T, fiche SAÉ 3.02</a></p>
+                    </div>
+                    <div class="card">
+                        <h5>3. Description réflexive de mon activité</h5>
+                        <p>Le moteur connaît le départ du véhicule avant que le centre en reçoive la confirmation. Pour suivre cet écart, j’ai repris le chemin d’un seul événement dans le code du groupe. Le client lui attribue un numéro, le place dans une file, puis attend l’accusé de réception correspondant.</p><p>Pendant la réorganisation du code, j’ai harmonisé les noms des méthodes et leurs appels entre interface, réseau et stockage. J’ai compris pourquoi le centre fait deux lectures SQL. La première répond à « Qui est disponible maintenant ? » et la seconde à « Quand ce véhicule a-t-il changé d’état ? ».</p>
+                    </div>
+                    <div class="card">
+                        <h5>4. Traces et preuves vérifiables</h5>
+                        <ul>
+                            <li><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/commit/02b07d83cbcc053b36cd5300ee340d23fe20fed6">Ma révision du client, du stockage et des fenêtres</a> · 29 octobre. La première implémentation TCP et MariaDB figure dans <a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/commit/3e1212e3218f653ba8957cedacd7473d1f19bcba">le commit de Selim</a>.</li>
+                            <li><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/blob/4f88df5d57300043eb7614646c76df1ecb9b9e1c/src/interface/fenetre_simulation.py#L226-L236">Suivre un départ de mission jusqu’à la file du client</a>.</li>
+                            <li><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/blob/4f88df5d57300043eb7614646c76df1ecb9b9e1c/src/stockage/mariadb.py#L72-L80">Lire les deux requêtes de StockageMariaDB.instantane()</a> · véhicules par identifiant et 100 derniers changements.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </article>
     </div>
@@ -425,6 +503,21 @@
                     <figcaption>Arborescence du projet Django et page home.html dans PyCharm.</figcaption>
                 </figure>
             </div>
+
+            <div class="project-card" id="projet-sae204">
+                <h3>SAÉ 2.04 — Projet intégratif</h3>
+                <p>La maquette réunissait quatre VLAN (voix, utilisateurs, serveurs et administration), la téléphonie IP et une chaîne de collecte de températures par MQTT. Les données devaient ensuite être consultables dans Django.</p>
+                <p>Le livrable demandé au groupe était un <strong>schéma manuscrit de l’infrastructure matérielle et logicielle</strong>, au format A3 proposé. Deux oraux individuels portaient sur le réseau et les télécoms, puis sur la collecte, le Web et la base de données.</p>
+                <p><a href="#preuves-sae204">Voir les consignes des livrables</a></p>
+            </div>
+
+            <div class="project-card" id="projet-sae302">
+                <h3>SAÉ 3.02 — Facture sucrée</h3>
+                <p>Sur notre carte de Colmar, une ambulance et un camion de pompiers peuvent partir en même temps. Mon travail sur les trajets et les feux m’a amené à décider lequel passe en premier quand ils arrivent au même carrefour.</p>
+                <p>Mes trois fiches du semestre 3 suivent l’intégration du code en équipe, l’interprétation de la priorité et le suivi des états au centre.</p>
+                <p class="liens-fiches"><a href="#sae302-administrer">Administrer</a> · <a href="#sae302-connecter">Connecter</a> · <a href="#sae302-programmer">Programmer</a></p>
+                <p><a href="#preuves-sae302">Ouvrir le code et les documents du projet</a></p>
+            </div>
         </div>
     </div>
 </section>
@@ -491,6 +584,31 @@
                     <li><strong>Apprentissage critique :</strong> AC13.04 — Connaître l’architecture et les technologies d’un site web.</li>
                 </ul>
             </div>
+
+            <div class="proof-box proof-box-large" id="preuves-sae302">
+                <span>SAÉ 3.02 · Semestre 3</span>
+                <h3>Le passage de deux secours au même carrefour</h3>
+                <p>Dans ma correction du 21 octobre, je vérifie d’abord si un secours est déjà engagé. Parmi les demandes encore en concurrence, le programme choisit ensuite celle qui arrive en tête selon la règle de priorité.</p>
+                <details>
+                    <summary>Lire les trois lignes de ma correction</summary>
+                    <pre><code>engaged = [request for request in crossings if request.engaged]
+candidates = engaged or crossings or requests
+self.owner = min(candidates, key=self._priority_order) if candidates else None</code></pre>
+                    <p><a href="https://github.com/aymbrique/SAE-3.02--D-velopper-une-application-communicante/blob/271e9c93e78b886f0182a86f6ab7832fca90bcbb/src/simulation/feux.py#L79-L81">Aymeri · feux.py, lignes 79 à 81</a></p>
+                </details>
+                <ul class="proof-details">
+                    <li><a href="annexes/sae302/Cahier_des_charges_SAE302.pdf">Cahier des charges (PDF)</a> · F19 page 3 et essais T12–T13 page 6.</li>
+                    <li><a href="annexes/sae302/Bilan_Projet.pdf">Bilan du projet (PDF)</a> · essais et choix techniques pages 2–3, usage de l’IA documenté page 4.</li>
+                    <li><a href="annexes/sae302/Recette_SAE302.txt">Résultats du contrôle du 28 novembre (TXT)</a> · carte, arbitrage, décodage et conditions des essais réseau et base.</li>
+                    <li><a href="annexes/sae302/Projet_SAE302.zip">Tous les fichiers du projet PyCharm (ZIP)</a> · version Git du 24 novembre, avec les sources Python, SQL et les tests.</li>
+                </ul>
+            </div>
+            <div class="proof-box proof-box-large" id="preuves-sae204">
+                <span>SAÉ 2.04 · Semestre 2</span>
+                <h3>Ce que devait montrer la maquette intégrative</h3>
+                <p>Le schéma A3 devait permettre de retrouver les équipements, les services, les adresses IP, les ports et les protocoles. Pour la collecte, le sujet demandait de montrer un message reçu dans le terminal, puis sa conservation dans un fichier ou dans la base.</p>
+                <p><a href="annexes/sae204/Consignes_SAE204.pdf">Lire les extraits du sujet de l’IUT (PDF)</a> · diapositives 6, 19 et 30. Cette annexe documente les attendus du projet.</p>
+            </div>
         </div>
     </div>
 </section>
@@ -527,7 +645,7 @@
                 Cette première année de BUT RT m’a permis d’acquérir des bases solides en réseaux, télécommunications et développement. Même si certaines notions demandent encore de la pratique, les SAÉ m’ont vraiment aidé à progresser grâce à des projets concrets et appliqués.
             </p>
             <p>
-               L’an prochain, j’aimerais m’orienter vers l’option cybersécurité, car c’est le domaine qui m’a le plus intéressé cette année. J’ai envie de renforcer mes compétences dans ce secteur, notamment en configuration, sécurisation et dépannage d’infrastructures. 
+               En deuxième année, j’ai choisi le parcours cybersécurité. Avec la SAÉ 3.02, j’ai pris l’habitude de décrire un problème par un scénario précis. Pour expliquer un feu bloqué, je peux indiquer quel véhicule était engagé, quelle mission avait commencé en premier et quel test reproduit la situation. 
             </p>
         </div>
     </div>
@@ -550,6 +668,9 @@
             <p>
                 These projects helped me improve my technical skills, teamwork and problem-solving methods.
                 They also confirmed my interest in networking and cybersecurity.
+            </p>
+            <p>
+                In my second year, I worked on a traffic simulation. I changed how the lights choose between an ambulance and a fire engine approaching the same junction. We tested what happens when one vehicle is already crossing. Our control centre receives status updates over TCP and keeps their history in MariaDB.
             </p>
         </div>
     </div>

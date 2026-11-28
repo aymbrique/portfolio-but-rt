@@ -352,3 +352,71 @@ footer {
 .proof-box-large {
     border-style: solid;
 }
+
+/* Fiches de compétences du semestre 3 */
+.fiche-sae {
+    margin-top: 30px;
+}
+
+.fiche-sae h5 {
+    color: #1d4ed8;
+    font-size: 18px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.fiche-sae p:last-child,
+.fiche-sae .grid {
+    margin-bottom: 0;
+}
+
+.fiche-sae .card,
+#preuves-sae302 {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+.fiche-sae,
+.project-card[id],
+.proof-box[id] {
+    scroll-margin-top: 85px;
+}
+
+.fiche-sae a,
+.project-card a,
+.proof-box a {
+    color: #1d4ed8;
+    text-underline-offset: 0.16em;
+}
+
+.liens-fiches {
+    line-height: 1.9;
+}
+
+.proof-box details {
+    padding: 10px 0;
+}
+
+.proof-box summary {
+    color: #1d4ed8;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.proof-box pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    background: #f4f7fb;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .fiche-sae,
+    .project-card[id],
+    .proof-box[id] {
+        scroll-margin-top: 155px;
+    }
+}
